@@ -1,0 +1,14 @@
+## Population genetics of marine species
+
+Genetic diversity and population structure of *Pocillopora* spp. corals in the Gulf of Papagayo, Costa Rica.
+
+**Methods:**
+- Population genetics
+- Genomic data analysis
+- Statistical modelling
+- Data visualisation
+
+**Tools:**
+`R` · `Python` · `Bash` · `Git`
+
+[View project →](projects/population-genetics.qmd)
