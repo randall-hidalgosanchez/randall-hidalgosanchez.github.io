@@ -1,0 +1,24 @@
+---
+title: "Randall Hidalgo Sánchez"
+---
+
+## About
+
+I am a Biologist and Data Scientist with a strong interest in computational biology, bioinformatics, and data analysis. My work focuses on leveraging computational tools to understand complex biological systems and contribute to advancements in the field.
+
+My current research interests include: marine biology, genomics, and the application of machine learning techniques to biological data. I am passionate about using data-driven approaches to uncover insights that can lead to meaningful scientific discoveries.
+
+My current toolkit includes: 
+
+- R
+- Python
+- SQL
+- Git/GitHub
+- Linux/Unix
+- Bash scripting
+
+## Projects
+
+Thesis on population genetics of marine species, focusing on the genetic diversity and structure of populations in different environmental contexts. This research aims to inform conservation strategies and enhance our understanding of marine biodiversity.
+
+

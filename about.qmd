@@ -1,0 +1,13 @@
+---
+title: "About"
+---
+
+![](images/profile.jpg){.profile-photo}
+
+I am a Costa Rican biologist with a background in zoology and an interest in bioinformatics, computational biology, and data science. I hold a Bachelor of Science in Biology and a Licenciatura in Zoology. I also started an MSc in Bioinformatics and Systems Biology, which I later paused while continuing to develop my computational skills and explore new areas of interest.
+
+My main areas of interest include marine biology, molecular ecology, population genomics, phylogenomics and conservation. I am particularly interested in how molecular data and computational methods can be used to study biological systems and address questions related to biodiversity, evolution, and population dynamics.
+
+During my training, I have gained experience with marine surveys, field sampling, laboratory work, and molecular techniques. These experiences have given me a broad perspective on biological research and motivated me to develop stronger computational skills for working with biological data. I am currently expanding my experience with R, Python, SQL, Bash, Linux, and reproducible workflows, with the goal of applying these tools to biological research through data analysis, automation, and the development of reproducible computational pipelines.
+
+Outside of science, I enjoy heavy metal music, anime, and videogames. I also play Yu-Gi-Oh!, which has been a long-standing hobby of mine. 
