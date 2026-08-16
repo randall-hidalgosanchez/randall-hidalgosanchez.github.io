@@ -1,6 +1,7 @@
 /* css styles */
 
-.profile-photo {
+/* change photo size and shape, in about section */
+.about-photo {
   width: 180px;
   height: 180px;
   border-radius: 50%;
@@ -8,4 +9,49 @@
   border-radius: 50%;
   object-fit: cover;
   margin: 0 auto;
+}
+
+
+/* change photo size and shape, in index section */
+.profile-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+
+    /* Move image slightly right */
+  margin-left: 30px;
+
+  /* Move image slightly down */
+  margin-top: 90px;
+}
+
+
+/* change footer icon size and margin */
+.footer-icon {
+  font-size: 1.1rem;
+  margin: 0 1px;
+}
+
+
+/* change footer icon color on hover */
+.footer-icon:hover {
+  color: #33b65f;
+}
+
+/* change background and text color for dark and light themes */
+body.quarto-dark {
+  --bs-body-bg: #071d26;        /* deep ocean blue-black */
+  --bs-body-color: #e6f2f3;     /* soft white text */
+  --bs-primary: #00a6b2;        /* ocean turquoise */
+  --bs-link-color: #4dd9e8;     /* bright aqua links */
+}
+
+
+/* change background and text color for light theme */
+body.quarto-light {
+  --bs-body-bg: #f5fbfc;        /* almost white, slightly blue */
+  --bs-body-color: #16323f;     /* dark blue-grey text */
+  --bs-primary: #007c91;        /* darker ocean teal */
+  --bs-link-color: #007c91;
 }
